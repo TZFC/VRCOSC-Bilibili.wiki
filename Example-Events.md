@@ -22,3 +22,7 @@ guard
 ```
 {'room_display_id': '5561470', 'room_real_id': 5561470, 'type': 'GUARD_BUY', 'data': {'cmd': 'GUARD_BUY', 'data': {'uid': 79667344, 'username': '无光之日', 'guard_level': 3, 'num': 1, 'price': 198000, 'gift_id': 10003, 'gift_name': '舰长', 'start_time': 1702580687, 'end_time': 1702580687}}}
 ```
+warning
+```
+{'room_display_id': '870004', 'room_real_id': 870004, 'type': 'WARNING', 'data': {'cmd': 'WARNING', 'roomid': 870004, 'msg': '直播中涉及低俗表演、低俗动作、低俗行为'}}
+```
